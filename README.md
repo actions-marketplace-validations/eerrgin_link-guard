@@ -1,5 +1,7 @@
 # link-guard
 
+**Tarayıcı sürümü:** https://eerrgin.github.io/link-guard/  · Kurulum gerektirmeden modern tarayıcılarda çalışır. Tarayıcı güvenliği nedeniyle CORS izni olmayan dış siteler doğrulanamaz; tam kapsamlı tarama için CLI sürümü kullanılmalıdır.
+
 Kırık bağlantıları, yönlendirme zincirlerini ve yavaş yanıtları yayına almadan önce yakalayan hafif bir komut satırı aracı.
 
 Yazan: [Ergin Kaplan](https://github.com/eerrgin)
