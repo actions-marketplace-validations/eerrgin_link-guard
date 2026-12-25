@@ -1,7 +1,7 @@
 {
   "name": "link-guard",
   "version": "0.1.0",
-  "description": "Kırık bağlantıları, yönlendirme zincirlerini ve yavaş yanıtları CI'da yakalayan hafif bir CLI.",
+  "description": "Tarayıcı ve Node.js CLI için kırık bağlantı, yönlendirme ve yavaş yanıt tarayıcısı.",
   "type": "module",
   "bin": {
     "link-guard": "./bin/link-guard.js"
@@ -39,5 +39,5 @@
   "bugs": {
     "url": "https://github.com/eerrgin/link-guard/issues"
   },
-  "homepage": "https://github.com/eerrgin/link-guard#readme"
+  "homepage": "https://eerrgin.github.io/link-guard/"
 }
