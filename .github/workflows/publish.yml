@@ -25,7 +25,6 @@ jobs:
 
       - name: Verify package
         run: |
-          npm ci --ignore-scripts
           npm test
           npm pack --dry-run
 
