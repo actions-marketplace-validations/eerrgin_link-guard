@@ -1,0 +1,43 @@
+{
+  "name": "link-guard",
+  "version": "0.1.0",
+  "description": "Kırık bağlantıları, yönlendirme zincirlerini ve yavaş yanıtları CI'da yakalayan hafif bir CLI.",
+  "type": "module",
+  "bin": {
+    "link-guard": "./bin/link-guard.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node ./bin/link-guard.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "broken-links",
+    "redirect",
+    "cli",
+    "ci",
+    "seo",
+    "link-guard"
+  ],
+  "author": "Ergin Kaplan <catsnovel2@gmail.com> (https://github.com/eerrgin)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eerrgin/link-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/eerrgin/link-guard/issues"
+  },
+  "homepage": "https://github.com/eerrgin/link-guard#readme"
+}
