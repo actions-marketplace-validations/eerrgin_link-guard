@@ -1,0 +1,20 @@
+name: link-guard
+description: Bir siteyi kırık bağlantı, yönlendirme zinciri ve yavaş yanıt için tarar.
+author: Ergin Kaplan
+branding:
+  icon: link
+  color: blue
+inputs:
+  url:
+    description: Taranacak sayfa veya sitemap adresi
+    required: true
+  args:
+    description: Ek link-guard seçenekleri
+    required: false
+    default: "--max-pages 40"
+runs:
+  using: composite
+  steps:
+    - name: Tara
+      shell: bash
+      run: node "${{ github.action_path }}/bin/link-guard.js" "${{ inputs.url }}" ${{ inputs.args }}
